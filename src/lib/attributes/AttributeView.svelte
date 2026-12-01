@@ -37,6 +37,8 @@
 			slug: attribute.slug,
 			username: profile.username,
 		})}
-		class="self-end rounded bg-success px-2 py-1">{m.attributes_view_edit()}</a
+		class="self-end rounded bg-success px-2 py-1"
 	>
+		{m.attributes_view_edit()}
+	</a>
 </main>
