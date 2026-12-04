@@ -37,6 +37,8 @@
 			slug: item.slug,
 			username: profile.username,
 		})}
-		class="self-end rounded bg-success px-2 py-1">{m.items_view_edit()}</a
+		class="self-end rounded bg-success px-2 py-1"
 	>
+		{m.items_view_edit()}
+	</a>
 </div>
